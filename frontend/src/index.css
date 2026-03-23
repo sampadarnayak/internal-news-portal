@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  body {
+  @apply font-serif bg-gray-100 text-gray-900;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+

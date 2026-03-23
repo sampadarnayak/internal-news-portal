@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "message": "The recent product update has significantly improved our workflow. Great job by the development team!",
+    "date": "2025-08-01"
+  },
+  {
+    "name": "Priya Desai",
+    "message": "Could we consider more training sessions for the new onboarding process? Some team members are still facing difficulties.",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "Divya Nair",
+    "message": "The recent team event was very well-organized and created a much-needed break from the usual routine. It helped boost morale and encouraged more informal bonding across teams. It would be great if we could plan something similar every quarter.",
+    "date": "2025-08-06"
+  },
+  {
+    "name": "Rahul Verma",
+    "message": "Really appreciate the way internal communication has improved over the last quarter. Keep it up!",
+    "date": "2025-08-03"
+  },
+  {
+    "name": "Tanvi Shah",
+    "message": "The new internal communication system has significantly improved our team's collaboration. I appreciate how quickly messages are delivered and how easy it is to track project updates in real-time. That said, a brief onboarding guide for new employees would be really helpful to make the most of the platform.",
+    "date": "2025-08-03"
+  },
+  {
+    "name": "Karan Batra",
+    "message": "I've noticed a positive change in how feedback is being received across departments. It's encouraging to see leaders actively listening and implementing suggestions. One area that could still improve is setting clearer timelines when responding to submitted ideas.",
+    "date": "2025-08-04"
+  },
+  {
+    "name": "Zaid Mirza",
+    "message": "The UI of the news portal is clean and user-friendly. However, it would be more effective if we could add tagging or filtering based on department so that employees can view updates that are most relevant to them. Overall, a great step forward!",
+    "date": "2025-08-04"
+  },
+  {
+    "name": "Ankit Joshi",
+    "message": "Can we consider implementing a mentorship program for new joiners? It might help them integrate better.",
+    "date": "2025-08-04"
+  },
+  {
+    "name": "Ritika Menon",
+    "message": "The recent leadership Q&A session was very insightful. More of these would be beneficial.",
+    "date": "2025-08-03"
+  },
+  {
+    "name": "Meher Joshi",
+    "message": "I want to appreciate the effort put into improving the documentation. It's much clearer and easier to follow now. One suggestion: it might be helpful to add video walkthroughs for complex processes, especially for onboarding new team members.",
+    "date": "2025-08-05"
+  },
+  {
+    "name": "Sneha Iyer",
+    "message": "It would be helpful to have a shared resource library for project documents and templates.",
+    "date": "2025-08-05"
+  }
+]

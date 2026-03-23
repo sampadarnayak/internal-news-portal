@@ -1,0 +1,99 @@
+[
+  {
+    "category": "Technology",
+    "articles": [
+      {
+        "title": "AI Breakthrough 2025",
+        "file": "article-1.md"
+      },
+      {
+        "title": "New Device Launch",
+        "file": "article-2.md"
+      },
+      {
+        "title": "Tech Expo Highlights",
+        "file": "article-3.md"
+      }
+    ]
+  },
+  {
+    "category": "Product",
+    "articles": [
+      {
+        "title": "Product A Launched",
+        "file": "article-4.md"
+      },
+      {
+        "title": "Product B Enhancements",
+        "file": "article-5.md"
+      },
+      {
+        "title": "Product C Success",
+        "file": "article-6.md"
+      },
+      {
+        "title": "Upcoming Releases",
+        "file": "article-7.md"
+      }
+    ]
+  },
+  {
+    "category": "Achievements",
+    "articles": [
+      {
+        "title": "Awarded Best Workplace",
+        "file": "article-8.md"
+      },
+      {
+        "title": "Employee of the Month",
+        "file": "article-9.md"
+      },
+      {
+        "title": "Top Innovation Recognition",
+        "file": "article-10.md"
+      },
+      {
+        "title": "Global Ranking",
+        "file": "article-11.md"
+      }
+    ]
+  },
+  {
+    "category": "Events",
+    "articles": [
+      {
+        "title": "Annual Tech Meet",
+        "file": "article-12.md"
+      },
+      {
+        "title": "Leadership Summit",
+        "file": "article-13.md"
+      },
+      {
+        "title": "Hackathon Winners",
+        "file": "article-14.md"
+      }
+    ]
+  },
+  {
+    "category": "Updates",
+    "articles": [
+      {
+        "title": "Policy Change Notice",
+        "file": "article-15.md"
+      },
+      {
+        "title": "Remote Work Update",
+        "file": "article-16.md"
+      },
+      {
+        "title": "Security Advisory",
+        "file": "article-17.md"
+      },
+      {
+        "title": "Platform Downtime",
+        "file": "article-18.md"
+      }
+    ]
+  }
+]
